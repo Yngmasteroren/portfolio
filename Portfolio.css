@@ -355,4 +355,15 @@ span{
     padding: 0;
     box-sizing: border-box;
 }
+.btn + .btn {
+  margin-left: 15px;
+  background: transparent;
+  color: #00eeff;
+  border: 2px solid #00eeff;
+}
 
+.btn + .btn:hover {
+  background: #00eeff;
+  color: #081b29;
+  box-shadow: 0 0 20px #00eeff;
+}
