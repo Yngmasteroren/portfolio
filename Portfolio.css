@@ -367,3 +367,38 @@ span{
   color: #081b29;
   box-shadow: 0 0 20px #00eeff;
 }
+@media (max-width: 768px) {
+    * { box-sizing: border-box; }
+  body { overflow-x: hidden; }
+
+  header, nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 15px;
+  }
+  nav a { margin: 5px 10px; display: inline-block; }
+
+  section { padding: 40px 20px; }
+
+  #home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+  }
+  #home h1 { font-size: 2.2rem; line-height: 1.2; }
+  #home h2, #home h3 { font-size: 1.4rem; line-height: 1.3; }
+  #home p, .p { font-size: 1rem; line-height: 1.6; }
+
+  #home img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .btn { display: inline-block; margin: 8px 5px; }
+  .btn + .btn { margin-left: 5px; }
+}
