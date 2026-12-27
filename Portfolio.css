@@ -388,6 +388,19 @@ span{
     align-items: center;
     text-align: center;
     gap: 25px;
+      #contact { text-align: center; }
+#contact div {
+  width: 90% ;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  text-align: left;
+}
+#contact a {
+  word-break: break-all;
+  font-size: 0.95rem;
+}
   }
   #home h1 { font-size: 2.2rem; line-height: 1.2; }
   #home h2, #home h3 { font-size: 1.4rem; line-height: 1.3; }
